@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Fernando Pessoa — Lisbon Story Heroes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Cabeçalho -->
+        <header>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Lisbon Story Heroes" class="logo logo-animado">
+            </a>
+
+            <nav>
+                <a href="herois.html">Heróis</a> |
+                <a href="tours.html">Tours</a> |
+                <a href="galeria.html">Galeria</a> |
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- INTRODUÇÃO EM POLAROID + IMAGEM -->
+            <section class="intro-tour">
+
+                <!-- Polaroid com texto -->
+                <div class="polaroid intro-polaroid">
+                    <div class="polaroid-content">
+                        <p>
+                            Caminha por Lisboa ao lado de Fernando Pessoa — ou melhor, de Álvaro de Campos, Ricardo Reis,
+                            Alberto Caeiro… depende do humor do dia.  
+                            Descobre a cidade que deu voz ao poeta dos mil eus, entre cafés, ruas silenciosas e pensamentos demasiado altos para caberem num só corpo.
+                        </p>
+
+                        <h3>Sobre esta atividade</h3>
+                        <ul class="atividade-lista">
+                            <li class="atividade-cancelamento">
+                                <strong>Cancelamento gratuito</strong><br>
+                                Cancele até 24 horas de antecedência para reembolso.
+                            </li>
+                            <li class="atividade-pagamento">
+                                <strong>Reserve agora, pague depois</strong><br>
+                                Mantenha o seu plano de viagem flexível — reserve o lugar sem pagar nada hoje.
+                            </li>
+                            <li class="atividade-duracao">
+                                <strong>Duração 2 horas</strong><br>
+                                Consulte a disponibilidade para ver os horários de início.
+                            </li>
+                            <li class="atividade-guia">
+                                <strong>Guia</strong><br>
+                                Português / Inglês
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Imagem ao lado -->
+                <div class="intro-image">
+                    <img src="img/pessoa.png" alt="Fernando Pessoa — Lisbon Story Heroes">
+                </div>
+
+            </section>
+
+            <!-- ITINERÁRIO + MAPA -->
+            <section class="tour-wrapper">
+
+                <div class="tour-info">
+                    <h2>Itinerário</h2>
+
+                    <ul class="tour-list">
+                        <li><strong>Local de partida:</strong> Café A Brasileira</li>
+                        <li><strong>Chiado</strong> — “Aqui, Pessoa observava o mundo… e o mundo fingia que não o via.”</li>
+                        <li><strong>Rua Garrett</strong> — “Onde o poeta caminhava devagar, como quem pensa mais depressa do que anda.”</li>
+                        <li><strong>Largo do Carmo</strong> — “Um dos lugares favoritos de Caeiro — simples, claro, sem metafísica.”</li>
+                        <li><strong>Miradouro de São Pedro de Alcântara</strong> — “Campos adorava este sítio: drama, horizonte e excesso.”</li>
+                        <li><strong>Baixa Pombalina</strong> — “Ricardo Reis apreciaria a ordem geométrica… e a distância emocional.”</li>
+                        <li><strong>Final:</strong> Casa Fernando Pessoa</li>
+                    </ul>
+                </div>
+
+                <div class="tour-map">
+                    <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1yOQHQ77RcsWUSVgFdrnFMtuc-G0aBjc&ehbc=2E312F" width="640" height="480"></iframe>
+                </div>
+
+            </section>
+
+            <!-- SECÇÃO DE RESERVA -->
+            <section class="booking-section">
+                <div class="booking-info">
+                    <h3>A partir de <strong>30 €</strong> por pessoa</h3>
+
+                    <form class="booking-form">
+                        <label for="adultos">Adultos</label>
+                        <select id="adultos">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                        </select>
+
+                        <label for="data">Selecionar data</label>
+                        <input type="date" id="data">
+
+                        <button type="submit" class="btn-disponibilidade">Disponibilidade</button>
+                    </form>
+
+                    <p class="booking-note">✅ Cancelamento gratuito até 24h antes para reembolso total.</p>
+                    <p class="booking-note">💳 Reserve agora, pague depois — mantenha o seu plano flexível.</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer>
+            © 2026 Lisbon Story Heroes.
+        </footer>
+
+    </div>
+</body>
+</html>

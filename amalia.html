@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Amália Rodrigues — Lisbon Story Heroes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Cabeçalho -->
+        <header>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Lisbon Story Heroes" class="logo logo-animado">
+            </a>
+
+            <nav>
+                <a href="herois.html">Heróis</a> |
+                <a href="tours.html">Tours</a> |
+                <a href="galeria.html">Galeria</a> |
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- INTRODUÇÃO EM POLAROID + IMAGEM -->
+            <section class="intro-tour">
+
+                <!-- Polaroid com texto -->
+                <div class="polaroid intro-polaroid">
+                    <div class="polaroid-content">
+                        <p>
+                            Sobe e desce Alfama ao lado de Amália Rodrigues — a diva que começou no fado e acabou a dar baile até à música moderna.
+Entre becos, escadinhas e miradouros, descobre onde a saudade virou melodia… Porque em Alfama, até o fado sabe fazer remix.
+                        </p>
+
+                        <h3>Sobre esta atividade</h3>
+                        <ul class="atividade-lista">
+                            <li class="atividade-cancelamento">
+                                <strong>Cancelamento gratuito</strong><br>
+                                Cancele até 24 horas de antecedência para reembolso.
+                            </li>
+                            <li class="atividade-pagamento">
+                                <strong>Reserve agora, pague depois</strong><br>
+                                Mantenha o seu plano de viagem flexível — reserve o lugar sem pagar nada hoje.
+                            </li>
+                            <li class="atividade-duracao">
+                                <strong>Duração 2 horas</strong><br>
+                                Consulte a disponibilidade para ver os horários de início.
+                            </li>
+                            <li class="atividade-guia">
+                                <strong>Guia</strong><br>
+                                Português / Inglês
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Imagem ao lado -->
+                <div class="intro-image">
+                    <img src="img/amalia.png" alt="Amália Rodrigues — Lisbon Story Heroes">
+                </div>
+
+            </section>
+
+            <!-- ITINERÁRIO + MAPA -->
+            <section class="tour-wrapper">
+
+                <div class="tour-info">
+                    <h2>Itinerário</h2>
+
+                    <ul class="tour-list">
+                        <li><strong>Local de partida:</strong> Museu do Fado</li>
+                        <li><strong>Rua de São Pedro</strong> — “Onde Amália dizia que Lisboa cheirava a manjerico e a promessa.”</li>
+                        <li><strong>Escadinhas de São Miguel</strong> — “Aqui ecoavam guitarras que afinavam a alma.”</li>
+                        <li><strong>Largo do Chafariz de Dentro</strong> — “Um dos palcos improvisados da juventude da fadista.”</li>
+                        <li><strong>Miradouro de Santa Luzia</strong> — “O sítio onde a cidade parece cantar sozinha.”</li>
+                        <li><strong>Rua dos Remédios</strong> — “Onde a vida era dura, mas a voz era maior.”</li>
+                        <li><strong>Final:</strong> Casa de Amália (Rua de São Bento)</li>
+                    </ul>
+                </div>
+
+                <div class="tour-map">
+                    <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1dhY5g_mEfN0cx2IVuGHP2jH2mUlYz6o&ehbc=2E312F" width="640" height="480"></iframe>
+                </div>
+
+            </section>
+
+            <!-- SECÇÃO DE RESERVA -->
+            <section class="booking-section">
+                <div class="booking-info">
+                    <h3>A partir de <strong>30 €</strong> por pessoa</h3>
+
+                    <form class="booking-form">
+                        <label for="adultos">Adultos</label>
+                        <select id="adultos">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                        </select>
+
+                        <label for="data">Selecionar data</label>
+                        <input type="date" id="data">
+
+                        <button type="submit" class="btn-disponibilidade">Disponibilidade</button>
+                    </form>
+
+                    <p class="booking-note">✅ Cancelamento gratuito até 24h antes para reembolso total.</p>
+                    <p class="booking-note">💳 Reserve agora, pague depois — mantenha o seu plano flexível.</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer>
+            © 2026 Lisbon Story Heroes.
+        </footer>
+
+    </div>
+</body>
+</html>
